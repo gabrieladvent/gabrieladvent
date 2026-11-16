@@ -3,7 +3,9 @@ name: Waka Activity Readme
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 0 */7 * *"
+    # Every Sunday 00:00 UTC. ("*/7" in the day-of-month field ran on
+    # the 1st, 8th, 15th, 22nd and 29th, so the gap was not always 7 days.)
+    - cron: "0 0 * * 0"
 
 permissions:
   contents: write
@@ -20,6 +22,10 @@ jobs:
 
       - uses: athul/waka-readme@master
         with:
+          # This secret must hold a WakaTime OAuth token from
+          # https://wakatime.com/oauth, NOT the plugin API key (waka_...).
+          # WakaTime API keys are now write-only: reading stats with one
+          # returns 403 FORBIDDEN.
           WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
           SHOW_TITLE: true
           SECTION_NAME: waka
