@@ -6,7 +6,6 @@ I'm a fullstack developer.
 
 > Sometimes it works.  
 > Sometimes it breaks.  
-> And the bug always shows up uninvited. 
 
 # Weekly Report
 
