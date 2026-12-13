@@ -12,14 +12,14 @@ I'm a fullstack developer.
 <!--START_SECTION:waka-->
 
 ```md
-From: 28 November 2026 - To: 05 December 2026
+From: 05 December 2026 - To: 12 December 2026
 
-Total Time: 27 hrs 8 mins
+Total Time: 34 hrs 4 mins
 
-PHP              12 hrs 24 mins        ▇▇▇▇▇▇▇▇▇▇▇▂▁▁▁▁▁▁▁▁▁▁▁▁▁   44.42 %
-Markdown         6 hrs 22 mins         ▇▇▇▇▇▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁   22.85 %
-TypeScript       5 hrs 28 mins         ▇▇▇▇▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁   19.63 %
-Bru              56 mins               ▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁   03.36 %
+PHP              14 hrs 43 mins        ▇▇▇▇▇▇▇▇▇▇▄▁▁▁▁▁▁▁▁▁▁▁▁▁▁   42.33 %
+TypeScript       8 hrs 40 mins         ▇▇▇▇▇▇▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁   24.93 %
+Markdown         6 hrs 23 mins         ▇▇▇▇▅▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁   18.38 %
+CSS              1 hr 12 mins          ▆▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁   03.46 %
 ```
 
 <!--END_SECTION:waka-->
